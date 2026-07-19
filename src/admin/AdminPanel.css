@@ -1,0 +1,63 @@
+body{
+    background-color: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.admin-container{
+    width: 500px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.admin-title{
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.section-title{
+    color: #0d6efd;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.admin-container input,
+.admin-container select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.admin-container input:focus,
+.admin-container select:focus{
+    border-color: #0d6efd;
+    outline: none;
+}
+
+.save-btn{
+    width: 100%;
+    padding: 12px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.save-btn:hover{
+    background: #084298;
+}
+
+hr{
+    margin: 30px 0;
+}
